@@ -25,7 +25,7 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 📦 Latest releases I contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.24.7](https://github.com/renovatebot/renovate/releases/tag/45.24.7), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.0](https://github.com/renovatebot/renovate/releases/tag/45.25.0), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 1 week ago) - Bolt integration plugin for Foreman
 
 #### 🤝 The last 10 repositories I contributed to
