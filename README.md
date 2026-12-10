@@ -25,16 +25,17 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 📦 Latest releases I contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.25.3](https://github.com/renovatebot/renovate/releases/tag/45.25.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.28.5](https://github.com/renovatebot/renovate/releases/tag/45.28.5), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.5.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.5.0), 1 week ago) - Bolt integration plugin for Foreman
 
 #### 🤝 The last 10 repositories I contributed to
 
-- [betadots/foreman_hdm](https://github.com/betadots/foreman_hdm) -  (1 day ago)
+- [betadots/hammer-cli-foreman-hdm](https://github.com/betadots/hammer-cli-foreman-hdm) -  (today)
+- [a-st/bitbucket-pipelines-pipe-fsrt-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-fsrt-reporting) - Bitbucket Pipelines Pipe for FSRT Reporting (today)
+- [betadots/foreman_hdm](https://github.com/betadots/foreman_hdm) -  (today)
 - [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (2 days ago)
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (2 weeks ago)
 - [theforeman/smart-proxy](https://github.com/theforeman/smart-proxy) - RESTful proxies for DNS, DHCP, TFTP, BMC and Puppet (3 weeks ago)
-- [a-st/bitbucket-pipelines-pipe-fsrt-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-fsrt-reporting) - Bitbucket Pipelines Pipe for FSRT Reporting (3 weeks ago)
 - [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) - Performance Test Running and Reporting for Jenkins CI (3 weeks ago)
 - [a-st/container-foreman](https://github.com/a-st/container-foreman) - A containerized Foreman environment (4 weeks ago)
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io (4 weeks ago)
@@ -42,7 +43,7 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 👥 Check out some of my recent followers
 
-- [<img src="https://avatars.githubusercontent.com/u/180943377?u=e7e1a884bc26cd43d30a74ac1eb9d3b27744b390&amp;v=4" height="20" /> prankapple](https://github.com/prankapple)
+- [<img src="https://avatars.githubusercontent.com/u/180943377?u=205cd31552acff057e8fcb3e1342f1e26b4af0e6&amp;v=4" height="20" /> prankapple](https://github.com/prankapple)
 - [<img src="https://avatars.githubusercontent.com/u/128409641?u=1fa2b7eafd9b3701271c08df9284b84e7e3bd193&amp;v=4" height="20" /> wesleyscholl](https://github.com/wesleyscholl)
 - [<img src="https://avatars.githubusercontent.com/u/53240089?v=4" height="20" /> Kazumi7884](https://github.com/Kazumi7884)
 - [<img src="https://avatars.githubusercontent.com/u/13569827?v=4" height="20" /> identities](https://github.com/identities)
