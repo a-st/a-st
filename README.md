@@ -25,18 +25,18 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 📦 Latest releases I contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.40.4](https://github.com/renovatebot/renovate/releases/tag/45.40.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 2 days ago) - Bolt integration plugin for Foreman
-- [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1027.vcc0f0b_89c40b_](https://github.com/jenkinsci/performance-plugin/releases/tag/1027.vcc0f0b_89c40b_), 3 days ago) - Performance Test Running and Reporting for Jenkins CI
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.41.3](https://github.com/renovatebot/renovate/releases/tag/45.41.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 3 days ago) - Bolt integration plugin for Foreman
+- [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1027.vcc0f0b_89c40b_](https://github.com/jenkinsci/performance-plugin/releases/tag/1027.vcc0f0b_89c40b_), 4 days ago) - Performance Test Running and Reporting for Jenkins CI
 
 #### 🤝 The last 10 repositories I contributed to
 
-- [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (3 days ago)
+- [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (4 days ago)
 - [a-st/bitbucket-pipelines-pipe-fsrt-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-fsrt-reporting) - Bitbucket Pipelines Pipe for FSRT Reporting (1 week ago)
 - [betadots/foreman_hdm](https://github.com/betadots/foreman_hdm) -  (1 week ago)
 - [betadots/hammer-cli-foreman-hdm](https://github.com/betadots/hammer-cli-foreman-hdm) -  (1 week ago)
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) - Bolt integration plugin for Foreman (3 weeks ago)
-- [theforeman/smart-proxy](https://github.com/theforeman/smart-proxy) - RESTful proxies for DNS, DHCP, TFTP, BMC and Puppet (4 weeks ago)
+- [theforeman/smart-proxy](https://github.com/theforeman/smart-proxy) - RESTful proxies for DNS, DHCP, TFTP, BMC and Puppet (1 month ago)
 - [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) - Performance Test Running and Reporting for Jenkins CI (1 month ago)
 - [a-st/container-foreman](https://github.com/a-st/container-foreman) - A containerized Foreman environment (1 month ago)
 - [renovatebot/renovate](https://github.com/renovatebot/renovate) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io (1 month ago)
