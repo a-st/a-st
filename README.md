@@ -25,13 +25,13 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 📦 Latest releases I contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.51.1](https://github.com/renovatebot/renovate/releases/tag/45.51.1), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1034.v1506753925b_7](https://github.com/jenkinsci/performance-plugin/releases/tag/1034.v1506753925b_7), 2 days ago) - Performance Test Running and Reporting for Jenkins CI
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.51.3](https://github.com/renovatebot/renovate/releases/tag/45.51.3), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1034.v1506753925b_7](https://github.com/jenkinsci/performance-plugin/releases/tag/1034.v1506753925b_7), 3 days ago) - Performance Test Running and Reporting for Jenkins CI
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 1 week ago) - Bolt integration plugin for Foreman
 
 #### 🤝 The last 10 repositories I contributed to
 
-- [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (3 days ago)
+- [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (4 days ago)
 - [a-st/bitbucket-pipelines-pipe-fsrt-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-fsrt-reporting) - Bitbucket Pipelines Pipe for FSRT Reporting (2 weeks ago)
 - [betadots/foreman_hdm](https://github.com/betadots/foreman_hdm) -  (2 weeks ago)
 - [betadots/hammer-cli-foreman-hdm](https://github.com/betadots/hammer-cli-foreman-hdm) -  (2 weeks ago)
