@@ -25,14 +25,14 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 📦 Latest releases I contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.56.2](https://github.com/renovatebot/renovate/releases/tag/45.56.2), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
-- [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1034.v1506753925b_7](https://github.com/jenkinsci/performance-plugin/releases/tag/1034.v1506753925b_7), 5 days ago) - Performance Test Running and Reporting for Jenkins CI
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.56.4](https://github.com/renovatebot/renovate/releases/tag/45.56.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1034.v1506753925b_7](https://github.com/jenkinsci/performance-plugin/releases/tag/1034.v1506753925b_7), 6 days ago) - Performance Test Running and Reporting for Jenkins CI
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 1 week ago) - Bolt integration plugin for Foreman
 - [overlookinfra/smart_proxy_openbolt](https://github.com/overlookinfra/smart_proxy_openbolt) ([1.2.0](https://github.com/overlookinfra/smart_proxy_openbolt/releases/tag/1.2.0), 8 months ago) - Foreman Smart Proxy for Bolt integration
 
 #### 🤝 The last 10 repositories I contributed to
 
-- [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (today)
+- [a-st/bitbucket-pipelines-pipe-eslint-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-eslint-reporting) - Bitbucket Pipelines Pipe for ESLint Reporting (1 day ago)
 - [a-st/bitbucket-pipelines-pipe-fsrt-reporting](https://github.com/a-st/bitbucket-pipelines-pipe-fsrt-reporting) - Bitbucket Pipelines Pipe for FSRT Reporting (2 weeks ago)
 - [betadots/foreman_hdm](https://github.com/betadots/foreman_hdm) -  (2 weeks ago)
 - [betadots/hammer-cli-foreman-hdm](https://github.com/betadots/hammer-cli-foreman-hdm) -  (2 weeks ago)
