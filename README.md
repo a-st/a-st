@@ -25,7 +25,7 @@ The name's Alex, passionate software developer and Linux enthusiast. Not afraid 
 
 #### 📦 Latest releases I contributed to
 
-- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.3](https://github.com/renovatebot/renovate/releases/tag/45.60.3), 1 day ago) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
+- [renovatebot/renovate](https://github.com/renovatebot/renovate) ([45.60.4](https://github.com/renovatebot/renovate/releases/tag/45.60.4), today) - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
 - [jenkinsci/performance-plugin](https://github.com/jenkinsci/performance-plugin) ([1037.vb_6a_db_a_2806a_0](https://github.com/jenkinsci/performance-plugin/releases/tag/1037.vb_6a_db_a_2806a_0), 2 days ago) - Performance Test Running and Reporting for Jenkins CI
 - [overlookinfra/foreman_openbolt](https://github.com/overlookinfra/foreman_openbolt) ([1.6.0](https://github.com/overlookinfra/foreman_openbolt/releases/tag/1.6.0), 2 weeks ago) - Bolt integration plugin for Foreman
 - [overlookinfra/smart_proxy_openbolt](https://github.com/overlookinfra/smart_proxy_openbolt) ([1.2.0](https://github.com/overlookinfra/smart_proxy_openbolt/releases/tag/1.2.0), 8 months ago) - Foreman Smart Proxy for Bolt integration
